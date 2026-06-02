@@ -14,9 +14,9 @@
   },
   "dependencies": {
     "@astrojs/starlight": "0.39.2",
-    "@astrojs/vercel": "10.0.7",
+    "@astrojs/vercel": "10.0.8",
     "@pgshift/lint": "*",
-    "astro": "6.3.5",
+    "astro": "6.4.2",
     "starlight-theme-flexoki": "0.2.2"
   }
 }
