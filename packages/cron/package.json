@@ -33,6 +33,6 @@
   "devDependencies": {
     "@pgshift/lint": "*",
     "@pgshift/ts": "*",
-    "tsdown": "0.22.0"
+    "tsdown": "0.22.12"
   }
 }
